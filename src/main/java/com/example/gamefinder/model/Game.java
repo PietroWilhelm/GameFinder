@@ -35,7 +35,7 @@ public class Game {
 
     private String backdropUrl;
 
-    private boolean inWishList;
+    private boolean inWishlist;
 
     public EntityModel<Game> toEntityModel() {
         var linkAllGame = linkTo(methodOn(GameController.class).findAll()).withRel("all-games").withTitle("All games");
