@@ -31,7 +31,7 @@ public class Game {
     @ManyToOne
     private Platform platform;
 
-    private String coveUrl;
+    private String coverUrl;
 
     private String backdropUrl;
 
